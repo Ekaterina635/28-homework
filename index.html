@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>28 homework</title>
+
+</head>
+<body>
+  <h2>1. Создать новый пост</h2>
+  <form id="postForm">
+    <input type="number" id="userId" placeholder="ID пользователя" required>
+    <input type="text" id="title" placeholder="Заголовок" required>
+    <textarea id="body" placeholder="Текст поста" required></textarea>
+    <button type="submit">Создать пост</button>
+  </form>
+  <div id="postResponse"></div>
+
+  <h2>2. Список постов</h2>
+  <button id="loadPosts">Загрузить посты</button>
+  <div id="postsContainer"></div>
+
+  <h2>4. Обновление профиля</h2>
+  <form id="updateUserForm">
+    <input type="number" id="updateUserId" placeholder="ID пользователя" required>
+    <input type="text" id="updateName" placeholder="Новое имя" required>
+    <input type="email" id="updateEmail" placeholder="Новый email" required>
+    <button type="submit">Обновить пользователя</button>
+  </form>
+  <div id="userResponse"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
